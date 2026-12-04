@@ -36,7 +36,8 @@ jobs:
           cache: 'maven'
 
       - name: Build with Maven
-        run: xvfb-run mvn clean verify
+        run: mvn -v
+             xvfb-run mvn clean verify
         env:
           # localのmacでテストを実行すると警告メッセージのようなものがでる。無視できるもだが、これを設定することでログが表示されるので念の為設定,GitHub上ではmacでテストしない限り関係ない
           CORESVG_VERBOSE: "1"
