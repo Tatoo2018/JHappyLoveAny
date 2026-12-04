@@ -51,8 +51,11 @@ public abstract class SimpleJDTBuildTest {
 	@AfterEach
 	void tearDown() throws CoreException {
 		//
+		System.out.println("started tearDown");
 		if (project.exists()) {
+			System.out.println("deleting project on tearDown");
 			project.delete(true, true, null);
+			System.out.println("deleted project on tearDown");
 		}
 	}
 

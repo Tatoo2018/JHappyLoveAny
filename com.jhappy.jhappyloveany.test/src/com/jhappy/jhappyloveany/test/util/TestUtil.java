@@ -193,6 +193,14 @@ public class TestUtil {
 						display.sleep();
 					}
 				}
+				
+				// 目視確認用待機のあとにエディタを閉じる
+				if (page != null) {
+					page.closeAllEditors(false);
+				}
+				while (!display.isDisposed() && display.readAndDispatch()) {
+					// didClose などのUIイベントを処理
+				}
 
 			} catch (Exception e) {
 				e.printStackTrace();
