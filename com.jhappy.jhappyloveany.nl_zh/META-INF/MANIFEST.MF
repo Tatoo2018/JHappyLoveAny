@@ -7,4 +7,4 @@ Eclipse-BundleShape: jar
 Bundle-Vendor: JHAPPY
 Fragment-Host: com.jhappy.jhappyloveany.client;bundle-version="0.0.1"
 Automatic-Module-Name: com.jhappy.jhappyloveany.nl.zh
-Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-RequiredExecutionEnvironment: JavaSE-21
